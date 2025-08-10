@@ -30,8 +30,8 @@
         }
       },
       "extensions": [
+        "ms-toolsai.jupyter",
         "ms-python.python",
-        "ms-python.vscode-pylance",
         "charliermarsh.ruff",
         "ms-python.pylint",
         "continue.continue"
@@ -51,5 +51,5 @@
     "GIT_COMMITTER_NAME": "SaschaFuksa",
     "GIT_COMMITTER_EMAIL": "sascha.fuksa@gmail.com"
   },
-  "postCreateCommand": "sudo pip install uv && sudo uv pip install --system . && sudo uv pip install --system --group dev"
+  "postCreateCommand": "sudo pip install uv && sudo uv pip install --system .[dev,data] && sudo uv pip install --system jupyter ipykernel && /usr/local/bin/python -m ipykernel install --user --name devcontainer --display-name 'Python (System)' && jupyter kernelspec list"
 }

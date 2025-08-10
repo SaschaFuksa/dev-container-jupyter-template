@@ -11,19 +11,17 @@ dependencies = [
     "requests",
     "flask",
     "fastapi",
-    "uvicorn"
-    # --- Optional: MCP (kommentiert) ---
-    # "mcp",
-    # "pydantic",
-    # "websockets",
-    # "asyncio",
-    # "nest-asyncio",
-    # "langchain",
-    # "langchain-core",
-    # "langchain-community",
-    # "langchain-mcp-adapters",
-    # "langchain-ollama",
-    # "httpx"
+    "uvicorn[standard]",
+    "ipython",
+    "ipykernel",
+    "jupyterlab",
+    "jupyter-server",
+    "nbclassic",
+    "aiofiles",
+    "python-dotenv",
+    "pandas",
+    "numpy",
+    "matplotlib"
 ]
 
 [dependency-groups]
@@ -32,11 +30,3 @@ dev = [
     "mypy",
     "ruff"
 ]
-
-# Optional: Data Science
-# data = [
-#     "pandas",
-#     "numpy",
-#     "matplotlib",
-#     "jupyter"
-# ]
